@@ -35,7 +35,7 @@ I think this project can really proceed forwards in three distinct stages.
 
 ### Bug fixes
 
-The first stage is to fix any bugs that currently exist. The source of
+The first stage is to fix any bugs that are blocking usage. The source of
 truthiness for bugs that need to be fixed will be our Waffle board for the
 project. That can be found at https://waffle.io/loads/loads. Anything in the
 'Ready' column can be considered as ready to work on.
